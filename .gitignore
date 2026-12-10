@@ -1,0 +1,24 @@
+# Dependencias y compilación
+node_modules/
+build/
+.react-router/
+dist/
+*.tsbuildinfo
+
+# Secretos y variables locales (nunca subir)
+.env
+.env.*
+!.env.example
+
+# Datos y respaldos locales
+pb_data/
+*.tar.gz
+*.zip
+
+# Sistema / editor / herramientas
+.DS_Store
+Thumbs.db
+*.log
+.wrangler/
+.vscode/
+.idea/

@@ -1,0 +1,12 @@
+// wrangler.jsonc
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "recuperadoresarc",
+	"compatibility_date": "2026-12-08",
+	"assets": {
+		"directory": "./build/client"
+	},
+	"observability": {
+		"enabled": true
+	}
+}
